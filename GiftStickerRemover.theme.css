@@ -1,0 +1,16 @@
+/**
+ * @name Gift & Sticker Remover
+ * @author YourName
+ * @description Removes Gift and Sticker buttons from Discord's chat bar.
+ * @version 1.0.0
+ */
+
+/* Hide Gift button */
+button[aria-label*="Gift"] {
+    display: none !important;
+}
+
+/* Hide Sticker button */
+button[aria-label*="Sticker"] {
+    display: none !important;
+}
